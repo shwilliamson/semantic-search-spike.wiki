@@ -8,7 +8,7 @@ I want to make an app that is simple and straightforward, but has enough meat on
 We are going to bootstrap our app with the aforementioned Amplify CLI.  AWS has created an excellent [guide](https://aws-amplify.github.io/amplify-js/media/quick_start?platform=angular) to get setup new projects for a variety of platforms and front-end frameworks.  We will use Angular6 on top of a GraphQL API.  It's easy to get Amplify (the javascript SDK) confused with Amplify CLI (the toolchain).  Amplify CLI is a mostly a wrapper around CloudFormation that makes it easy to specify your infrastructure from the command line.  It distills the details of setting up services in AWS down to simple questions, from which it generates CloudFormation templates that handle the messy details.  These templates are part of your project (i.e. Infrastructure as Code) and can be manually tweaked and used to update your environment.  There are a lot of other cool features we'll explore later.
 
 ### AWS Services
-Here is an overview of the service I plan to use.  AWS can feel like a zoo, so here is a glossary of what we'll be dealing with.  Since this app is just for fun, we won't bother with domains, SSL, or monitoring (the kind of stuff you get from Route53, CloudFront, and CloudWatch).
+Here is an overview of the services I plan to use.  AWS can feel like a zoo, so here is a glossary of what we'll be dealing with.  Since this app is just for fun, we won't bother with domains, SSL, or monitoring (the kind of stuff you get from Route53, CloudFront, and CloudWatch).
 
 * **S3**: Object storage where static web content is hosted.
 * **Cognito**: Service that provides user registration and authentication.
