@@ -19,7 +19,7 @@ Here is an overview of the service I plan to use.  AWS can feel like a zoo, so h
 * **Comprehend**: Natural language processing (NLP) service that can 
 
 ## The plan
-This is going to take a while, so I plan on making this a series of several posts.  I may make smaller posts in between if there is a topic (such as authorization or custom lambda resolvers)
+This is going to take a while, so I plan on making this a series of several posts.  I may make smaller posts in between if there are topics (authorization, custom lambda resolvers, dynamodb streams, notifications) that warrant further exploration.
 
 * Part 1: Project setup, host site on S3, implement auth with Cognito.
 * Part 2: Implement API and document upload functionality
