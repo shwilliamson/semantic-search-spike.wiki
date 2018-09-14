@@ -16,7 +16,7 @@ Here is an overview of the service I plan to use.  AWS can feel like a zoo, so h
 * **S3**: Object storage for our documents
 * **DynamoDB**: NoSQL database that provides persistence for the GraphQL API
 * **ElasticSearch**: Indexes content for fast searching
-* **Comprehend**: Natural language processing (NLP) service that can 
+* **Comprehend**: Natural language processing (NLP) service that can identify key phrases and topics from text.
 
 ## The plan
 This is going to take a while, so I plan on making this a series of several posts.  I may make smaller posts in between if there are topics (authorization, custom lambda resolvers, dynamodb streams, notifications) that warrant further exploration.
