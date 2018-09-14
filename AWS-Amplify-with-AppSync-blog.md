@@ -19,7 +19,10 @@ Here is an overview of the service I plan to use.  AWS can feel like a zoo, so h
 * **Comprehend**: Natural language processing (NLP) service that can 
 
 ## The plan
-This is going to take a while, so I want to break this into a series of several posts.
-1. Setup Amplify and Angular environment, host site on S3, implement auth with Cognito.
+This is going to take a while, so I plan on making this a series of several posts.  I may make smaller posts in between if there is a topic (such as authorization or custom lambda resolvers)
+
+* Part 1: Project setup, host site on S3, implement auth with Cognito.
+* Part 2: Implement API and document upload functionality
+* Part 3: Implement semantic search using ElasticSearch and Comprehend.
 
 
