@@ -5,10 +5,13 @@ The pace at which AWS adds new services is relentless.  To keep up, I like to pe
 I want to make an app that is simple and straightforward, but has enough meat on the bone to touch the services I want to work with.  For this purpose, I will create an app that support upload of text documents to provide semantic, full-text search and classification of the contents.  There are a surprising number of pieces to this app, but there will be an equally surprising lack of code (as in not a lot).  
 
 ### Amplify CLI
-We are going to bootstrap our app with the aforementioned Amplify CLI.  AWS has created an excellent [guide](https://aws-amplify.github.io/amplify-js/media/quick_start?platform=angular) to get setup new projects for a variety of front-end frameworks.  We will use Angular6.
+We are going to bootstrap our app with the aforementioned Amplify CLI.  AWS has created an excellent [guide](https://aws-amplify.github.io/amplify-js/media/quick_start?platform=angular) to get setup new projects for a variety of front-end frameworks.  We will use Angular6.  It's easy to get Amplify (the javascript SDK) confused with Amplify CLI (the toolchain).  Amplify CLI is a mostly a wrapper around CloudFormation that makes it easy to specify your infrastructure from the command line.  It distills the details of setting up services in AWS down to simple questions, from which it generates CloudFormation templates that handle the messy details.  These templates are part of your project (i.e. Infrastructure as Code) and can be manually tweaked and used to update your environment.  There are a lot of other cool features we'll explore later.
 
-This will create CloudFormation templates in our project and allow us to easily create and teardown the environment on demand.
-The first piece will be an Angluar front-end that is hosted in S3.  Cognito will supply our  
+### AWS Services
+Here is an overview of the service I plan to use.  AWS can feel like a zoo, so it is important to create a glossary (top to bottom) of what they are and what we'll use them for.
+* **Route53**: The AWS DNS service that routes incoming traffic.
+* CloudFront: A content delivery network that caches your site at locations around the world.
+* S3: Object 
 
 ## The plan
 This is going to take a while, so I want to break this into a series of several posts.
