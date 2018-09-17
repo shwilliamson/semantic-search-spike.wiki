@@ -22,11 +22,15 @@ ng serve -o
 ```
 
 ## Initialize project
-Running the command below will initialize your project and create a root cloud formation stack for the project in aws.  Use the profile that you created previously.
+Running the command below will initialize your project and create a root cloud formation stack for the project in aws.  Use the profile that you created previously.  Then add auth to the project and accept the default configuration.  Pushing the changes will deploy the cloud formation templates and create a user pool in aws cognito.
 ```
 amplify init
 amplify add auth
 amplify push
+```
+There is a change in Angular 6 that requires that the line below be added to the top of the project's polyfills.ts.
+```
+(window as any).global = window;
 ```
 
 ```
