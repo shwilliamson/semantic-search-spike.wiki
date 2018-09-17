@@ -25,4 +25,13 @@ ng serve -o
 Running the command below will initialize your project and create a root cloud formation stack for the project in aws.  Use the profile that you created previously.
 ```
 amplify init
+amplify add auth
+amplify push
+```
+
+```
+import Amplify from 'aws-amplify';
+import awsmobile from './aws-exports';
+Amplify.configure(awsmobile)
+Amplify.Logger.LOG_LEVEL = 'DEBUG';
 ```
