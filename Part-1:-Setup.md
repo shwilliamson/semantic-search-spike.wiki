@@ -8,3 +8,4 @@ sudo npm install -g @angular/cli
 sudo npm install -g @aws-amplify/cli
 amplify configure
 ``` 
+The amplify configure command will prompt you to sign in to your aws account and walk you through creating a new IAM user.  Use the access and secret keys for this user when prompted.
