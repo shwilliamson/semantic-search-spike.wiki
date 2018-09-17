@@ -39,8 +39,7 @@ Amplify.Logger.LOG_LEVEL = 'DEBUG';
 ```
 
 ## Create backend services
-Now that our project is configured, we can add some services in aws for authentication and hosting in S3. Add auth to the project and accept the default configuration.  
-Pushing the changes will deploy the cloud formation templates, creating a user pool in aws cognito and a bucket in S3 to host the app.
+Now that our project is configured, we can add some services in aws for authentication and hosting in S3. Add auth to the project and accept the default configuration.  When adding hosting, choose the dev (s3 only with http) option. Pushing the changes will deploy the cloud formation templates, creating a user pool in aws cognito and a bucket in S3 to host the app.
 ```
 amplify add auth
 amplify add hosting
