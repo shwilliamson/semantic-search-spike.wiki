@@ -11,9 +11,10 @@ amplify configure
 The amplify configure command will prompt you to sign in to your aws account and walk you through creating a new IAM user.  Use the access and secret keys for this user when prompted.
 
 ## Create project
-First we create our angular project and verify it loads.
+First we create our angular project and verify it loads.  I recommend use of Visual Studio code for working with the project, but use whatever editor you are most comfortable with.
 ```
 ng new semantic-search-spike
 cd semantic-search-spike
+code .
 ng serve -o
 ```
