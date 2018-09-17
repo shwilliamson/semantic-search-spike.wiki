@@ -45,3 +45,9 @@ amplify add auth
 amplify add hosting
 amplify push
 ```
+
+## Publish your site
+Running amplify publish will build the angular app and upload it to the s3 bucket that is hosting the site.  It should automatically open a browser to the site when it completes.
+```
+amplify publish
+```
