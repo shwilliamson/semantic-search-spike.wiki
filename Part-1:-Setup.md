@@ -8,7 +8,7 @@ sudo npm install -g @angular/cli
 sudo npm install -g @aws-amplify/cli
 amplify configure
 ``` 
-The amplify configure command will prompt you to sign in to your aws account and walk you through creating a new IAM user.  Use the access and secret keys for this user when prompted.
+The amplify configure command will prompt you to sign in to your aws account and walk you through creating a new IAM user.  Use the access and secret keys for this user when prompted.  Save these credentials with a separate profile when prompted.
 
 ## Create project
 First we create our angular project and verify it loads.  I recommend use of Visual Studio code for working with the project, but use whatever editor you are most comfortable with.
@@ -22,6 +22,7 @@ ng serve -o
 ```
 
 ## Initialize project
+Running the command below will initialize your project and create a root cloud formation stack for the project in aws.  Use the profile that you created previously.
 ```
 amplify init
 ```
