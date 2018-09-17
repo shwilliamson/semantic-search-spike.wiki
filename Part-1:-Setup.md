@@ -51,3 +51,6 @@ Running amplify publish will build the angular app and upload it to the s3 bucke
 ```
 amplify publish
 ```
+
+## Implement authentication in the app
+TODO
