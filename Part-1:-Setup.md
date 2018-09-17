@@ -47,7 +47,7 @@ amplify push
 ```
 
 ## Publish your site
-Running amplify publish will build the angular app and upload it to the s3 bucket that is hosting the site.  It should automatically open a browser to the site when it completes.
+Running amplify publish will build the angular app and upload it to the s3 bucket that is hosting the site.  It should automatically open a browser to the site when it completes.  If the browser pulls up an error, check the outputPath property in angular.json and set it to "dist" so that the build files are placed directly in that folder (and not under a project sub-folder).
 ```
 amplify publish
 ```
