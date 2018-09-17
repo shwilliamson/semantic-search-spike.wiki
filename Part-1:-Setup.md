@@ -20,3 +20,8 @@ npm install --save aws-amplify-angular
 code .
 ng serve -o
 ```
+
+## Initialize project
+```
+amplify init
+```
