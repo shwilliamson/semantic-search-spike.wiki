@@ -15,6 +15,8 @@ First we create our angular project and verify it loads.  I recommend use of Vis
 ```
 ng new semantic-search-spike
 cd semantic-search-spike
+npm install --save aws-amplify
+npm install --save aws-amplify-angular
 code .
 ng serve -o
 ```
