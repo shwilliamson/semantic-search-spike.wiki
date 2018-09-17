@@ -32,7 +32,7 @@ There is a change in Angular 6 that requires that the line below be added to the
 ```
 (window as any).global = window;
 ```
-
+Now we import the generated amplify configuration into our project by adding the following to src/main.ts.
 ```
 import Amplify from 'aws-amplify';
 import awsmobile from './aws-exports';
