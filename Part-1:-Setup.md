@@ -78,3 +78,4 @@ Now that's done, replace the boilerplate angular landing page content in src/app
   <amplify-authenticator></amplify-authenticator>
 </div>
 ```
+You now should have a fully functional (though unstyled) login form.  You can click the "Create account" and "Reset your password" text and see that it provides these forms as well.  We won't bother with css to make it look pretty, the important point here is that this thing actually works!  Don't believe me, fill out the form to register and you will soon.
