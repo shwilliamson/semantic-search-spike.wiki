@@ -53,4 +53,4 @@ amplify publish
 ```
 
 ## Implement authentication in the app
-TODO
+Now it's time to add a login/registration page in our app.  
