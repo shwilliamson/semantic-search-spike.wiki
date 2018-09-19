@@ -10,16 +10,15 @@ We are going to bootstrap our app with the aforementioned Amplify CLI.  AWS has 
 ### AWS Services
 Here is an overview of the services I plan to use.  AWS can feel like a zoo, so here is a glossary of what we'll be dealing with.  Since this app is just for fun, we won't bother with domains, SSL, or monitoring (the kind of stuff you get from Route53, CloudFront, and CloudWatch).
 
-* **S3**: Object storage where static web content is hosted.
+* **S3**: Object storage where static web content is hosted.  Will also store our uploaded text documents.
 * **Cognito**: Service that provides user registration and authentication.
-* **AppSync**: Orchestrates our serverless GraphsQL API with lots of cool features.
-* **S3**: Object storage for our documents
-* **DynamoDB**: NoSQL database that provides persistence for the GraphQL API
-* **ElasticSearch**: Indexes content for fast searching
+* **AppSync**: Orchestrates our serverless GraphQL API with lots of cool features.
+* **DynamoDB**: NoSQL database that provides persistence for the GraphQL API.
+* **ElasticSearch**: Service around lucene index for fast searching.
 * **Comprehend**: Natural language processing (NLP) service that can identify key phrases and topics from text.
 
 ## The plan
-This is going to take a while, so I plan on making this a series of several posts.  I may make smaller posts in between if there are topics (authorization, custom lambda resolvers, dynamodb streams, notifications) that warrant further exploration.
+This will cover a lot of ground, so I plan on making this a series of three posts.  I may make smaller posts in between if there are topics (authorization, custom lambda resolvers, dynamodb streams, notifications) that warrant further exploration.
 
 * [Part 1](https://github.com/shwilliamson/semantic-search-spike/wiki/Part-1:-Setup): Project setup, host site on S3, implement auth with Cognito.
 * Part 2: Implement API and document upload functionality
