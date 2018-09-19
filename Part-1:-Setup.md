@@ -72,3 +72,9 @@ import { AmplifyAngularModule, AmplifyService } from 'aws-amplify-angular'
   ]
 })
 ```
+Now that's done, replace the boilerplate angular landing page content in src/app/app.component.html with the elements below and publish your site with `amplify publish`
+```
+<div id="container">
+  <amplify-authenticator></amplify-authenticator>
+</div>
+```
