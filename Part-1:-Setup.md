@@ -30,6 +30,12 @@ There is a change in Angular 6 that requires that the line below be added to the
 ```
 (window as any).global = window;
 ```
+Another annoying setup detail is to update src/tsconfig.app.json to add "node" to your compilerOptions type field.  It should look something like this.
+```
+  "compilerOptions": {
+    "types": ["node"]
+  }
+```
 Now we import the generated amplify configuration into our project by adding the following to main.ts.
 ```
 import Amplify from 'aws-amplify';
