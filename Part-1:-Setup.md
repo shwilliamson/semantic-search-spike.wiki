@@ -1,3 +1,10 @@
+This is the first post in a series about creating apps with Amazon amplify CLI and appSync.
+
+* Intro
+* Part 1: Project setup, host site on S3, implement auth with Cognito.
+* Part 2: Implement API and document upload functionality
+* Part 3: Implement semantic search using ElasticSearch and Comprehend.
+
 ## Setup
 In this post we will be setting up our project with angular and the amplify CLI.  You will need an aws account, but don't worry, everything we do here will fall well within the aws free-tier plan.  You must also install node in order to gain access to npm. Now, run the commands below to install the angular CLI, the amplify CLI, and configure aws credentials.
 
