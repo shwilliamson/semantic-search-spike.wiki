@@ -59,4 +59,16 @@ amplify publish
 ```
 
 ## Implement authentication in the app
-Now it's time to add a login/registration page in our app.  
+Now it's time to add a login/registration page in our app.  This is where the amplify CLI and SDK really come together to produce results.  Let's first import the amplify module and service in src/app/app.module.ts.
+```
+import { AmplifyAngularModule, AmplifyService } from 'aws-amplify-angular'
+
+@NgModule({
+  imports: [
+    AmplifyAngularModule
+  ],
+  providers: [
+    AmplifyService
+  ]
+})
+```
