@@ -39,8 +39,8 @@ Another annoying setup detail is to update src/tsconfig.app.json to add "node" t
 Now we import the generated amplify configuration into our project by adding the following to main.ts.
 ```
 import Amplify from 'aws-amplify';
-import awsmobile from './aws-exports';
-Amplify.configure(awsmobile)
+import awsexports from './aws-exports';
+Amplify.configure(awsexports)
 Amplify.Logger.LOG_LEVEL = 'DEBUG';
 ```
 
