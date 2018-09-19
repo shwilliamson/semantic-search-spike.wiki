@@ -39,7 +39,7 @@ Amplify.Logger.LOG_LEVEL = 'DEBUG';
 ```
 
 ## Create backend services
-Now that our project is configured, we can add some services in aws for authentication and hosting in S3. Add auth to the project and accept the default configuration.  When adding hosting, choose the dev (s3 only with http) option. Accept defaults for the other settings. Pushing the changes will deploy the cloud formation templates, creating a user pool in aws cognito and a bucket in S3 to host the app.
+Now that our project is configured, we can add some services in aws for authentication and hosting in S3. Add auth to the project and accept the default configuration.  When adding hosting, choose the dev (s3 only with http) option. Accept defaults for the other settings. Pushing the changes will deploy the cloud formation templates, creating a user pool in aws cognito and a bucket in S3 to host the app.  Afterwards, you can log into your aws account and see the resources in CloudFormation, Cognito and S3 that were created.
 ```
 amplify add auth
 amplify add hosting
@@ -47,7 +47,7 @@ amplify push
 ```
 
 ## Publish your site
-Running amplify publish will build the angular app and upload it to the s3 bucket that is hosting the site.  It should automatically open a browser to the site when it completes.  If the browser pulls up an error, check the outputPath property in angular.json and set it to "dist" so that the build files are placed directly in that folder (and not under a project sub-folder).
+Running amplify publish will build the angular app and upload it to the s3 bucket that is hosting the app.  It should automatically open a browser to the site when it completes.  If the browser pulls up an error, check the outputPath property in angular.json and set it to "dist" so that the build files are placed directly in that folder (and not under a project sub-folder).
 ```
 amplify publish
 ```
