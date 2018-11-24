@@ -11,6 +11,9 @@ In this post we will be setting up our project with angular and the amplify CLI.
 ```
 sudo npm install -g npm
 npm -v
+ 6.4.1
+node -v
+ v8.11.1
 sudo npm install -g @angular/cli
 sudo npm install -g @aws-amplify/cli
 amplify configure
