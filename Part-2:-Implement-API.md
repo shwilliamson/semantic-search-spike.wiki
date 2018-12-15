@@ -32,7 +32,7 @@ And finally add the router outlet directive in app.component.html
   <router-outlet></router-outlet>
 </div>
 ```
-Now we can respond to auth events by routing the app.  We'll set up the listener in app.component.ts by implementing the `onHubCapsule(capsule)` method.
+Now we can respond to auth events by routing the app.  We'll set up the listener in app.component.ts by implementing the `onHubCapsule(capsule)` method.  We setup the Hub.listen method in the constructor and then respond to sign up / sign in events by navigating to the new search component.
 ```
   router: Router;
 
@@ -59,6 +59,6 @@ Now we can respond to auth events by routing the app.  We'll set up the listener
       }
   };
 ```
-
+With all of this implemented, execute an `amplify publish` and visit the site to confirm that the routing behaves as expected on login.
 
 ## API
