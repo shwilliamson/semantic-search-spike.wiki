@@ -32,5 +32,33 @@ And finally add the router outlet directive in app.component.html
   <router-outlet></router-outlet>
 </div>
 ```
+Now we can respond to auth events by routing the app.  We'll set up the listener in app.component.ts by implementing the `onHubCapsule(capsule)` method.
+```
+  router: Router;
+
+  constructor(router: Router) {
+    this.router = router
+    Hub.listen('auth', this, 'authListener');
+  }
+
+  onHubCapsule(capsule) {
+      switch (capsule.payload.event) {
+        case 'signIn':
+          this.router.navigateByUrl('/search');
+          break;
+        case 'signUp':
+        this.router.navigateByUrl('/search');
+          break;
+        case 'signOut':
+        this.router.navigateByUrl('/');
+          break;
+        case 'signIn_failure':
+          break;
+        case 'configured':
+          break;
+      }
+  };
+```
+
 
 ## API
