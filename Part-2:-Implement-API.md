@@ -7,13 +7,13 @@ This is the second post in a series about creating apps with Amazon amplify CLI 
 
 ## Handle Authentication Events
 We left off in part 1 with user sign up / sign in implemented using aws amplify.  Now, we need to handle user auth events in our app to navigate to the appropriate pages when users log in and out.  Amplify uses a pub/sub model for events via its [Hub](https://aws-amplify.github.io/docs/js/hub) module.  Let first add upload and search components to the app.
-`
+```
 ng generate c upload
 ng generate c search
-`
+```
 Now let's add the router in app.module.
 
-`
+```
 import { RouterModule, Routes } from '@angular/router';
 
 const appRoutes: Routes = [
@@ -23,7 +23,7 @@ const appRoutes: Routes = [
 
 # add in the imports array
 RouterModule.forRoot(appRoutes)
-`
+```
 
 
 ## API
