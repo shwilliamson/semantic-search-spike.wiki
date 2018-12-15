@@ -25,6 +25,12 @@ const appRoutes: Routes = [
 # add in the imports array
 RouterModule.forRoot(appRoutes)
 ```
-
+And finally add the router outlet directive in app.component.html
+```
+<div id="container">
+  <amplify-authenticator></amplify-authenticator>
+  <router-outlet></router-outlet>
+</div>
+```
 
 ## API
