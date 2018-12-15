@@ -47,10 +47,10 @@ Now we can respond to auth events by routing the app.  We'll set up the listener
           this.router.navigateByUrl('/search');
           break;
         case 'signUp':
-        this.router.navigateByUrl('/search');
+          this.router.navigateByUrl('/search');
           break;
         case 'signOut':
-        this.router.navigateByUrl('/');
+          this.router.navigateByUrl('/');
           break;
         case 'signIn_failure':
           break;
