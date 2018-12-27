@@ -107,16 +107,16 @@ Now let's add the markup for our form in upload.component.html.
 ```
 <div class="container">
     <h1>Upload a document</h1>
-    <form>
+    <form (ngSubmit)="onSubmit()" #uploadForm="ngForm">
       <div class="form-group">
         <label for="description">Description</label>
         <input type="text" class="form-control" id="description" required>
       </div>
       <div class="form-group">
         <label for="file">File</label>
-        <input type="file" class="form-control" id="file">
+        <input type="file" class="form-control" id="file" accept=".txt" required>
       </div>
-      <button type="submit" class="btn btn-success">Submit</button>
+      <button type="submit" class="btn btn-success" [disabled]="!uploadForm.form.valid">Submit</button>
     </form>
 </div>
 ```
