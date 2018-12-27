@@ -82,4 +82,7 @@ Finally run `amplify push` and a cloud formation template will be executed to cr
 
 We can also generate typescript code in our project for the above schema by executing `amplify codegen`.  This will generate a src/graphql folder containing definitions for the queries, mutations, and subscriptions available for our Document object.  It will also create a src/API.ts file with types for use with these operations.
 
+## S3 storage
+Let's create a bucket in S3 for storing the raw documents by running `amplify add storage`.  When prompted, we'll call the resource "semanticsearchS3" and the bucket "semanticsearchdocs".  We'll provide read/write access to authenticated users only.  Don't forget to follow this with `amplify push`.
+
 
