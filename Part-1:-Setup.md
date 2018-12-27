@@ -88,7 +88,13 @@ Now that's done, replace the boilerplate angular landing page content in src/app
   <amplify-authenticator></amplify-authenticator>
 </div>
 ```
-You now should have a fully functional (though un-styled) login form.  You can click the "Create account" and "Reset your password" text and see that it provides these forms as well.  We won't bother with css to make it look pretty, the important point here is that this thing actually works!  Don't believe me?  Fill out the form to register and you will get another form to enter a verification code.  Check the email account you used for registration and you should have an email with this code.  Enter this code in the app and you are now a verified user and can log in to the app.  When you do, you will see a little welcome message and a "Signout" link.  If you login to your aws account and visit the cognito user pool that was created, you will see that your user now exists under "Users and groups".
+Due to a styling issue [issue](https://github.com/aws-amplify/amplify-js/issues/1870) with angular and amplify, you'll need to add the snippet below to your src/styles.css for the login form to be properly styled with the default amplify theme.
+```
+@import "~@aws-amplify/ui/src/Theme.css"; 
+@import "~@aws-amplify/ui/src/Angular.css";
+```
+
+You now should have a fully functional login form.  You can click the "Create account" and "Reset your password" text and see that it provides these forms as well.  We won't bother with css to make it look pretty, the important point here is that this thing actually works!  Don't believe me?  Fill out the form to register and you will get another form to enter a verification code.  Check the email account you used for registration and you should have an email with this code.  Enter this code in the app and you are now a verified user and can log in to the app.  When you do, you will see a little welcome message and a "Signout" link.  If you login to your aws account and visit the cognito user pool that was created, you will see that your user now exists under "Users and groups".
 
 ## Next post
 In the next post we will see how to listen for authentication state changes to be notified when users login/logout and obtain the auth token to use when calling the other aws services in our app.  We will also use the amplify CLI to generate our backend graphQL endpoint from a very simple annotated schema.  This api will allow us to upload text files to S3 and link to them from records in a DynamoDB database.
