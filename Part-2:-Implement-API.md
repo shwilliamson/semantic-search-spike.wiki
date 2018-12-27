@@ -63,8 +63,6 @@ With all of this implemented, execute an `amplify publish` and visit the site to
 
 ## API
 
-Now it's time to add a backend to our app.  We will create a graphQL api using the amplify-cli as follows:
-```
-amplify add api
+Now it's time to add a backend to our app.  We will create a graphQL api using the amplify-cli with `amplify add api`.  Choose the GraphQL option and Cognito User Pool authorization.  Name the API semanticsearchspike and allow the amplify-cli to generate a default schema under amplify/backend/semanticsearchspike/schema.graphql.
 
-```
+
