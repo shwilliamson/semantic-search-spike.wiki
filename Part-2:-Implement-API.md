@@ -96,11 +96,11 @@ Let's create a bucket in S3 for storing the raw documents by running `amplify ad
 ## Upload
 Now we can upload a file.  Let's first add support for angular Forms in app.module.ts.
 ```
-import { FormsModule } from '@angular/forms';
+import { ReactiveFormsModule } from '@angular/forms';
 
   imports: [
     ...,
-    FormsModule
+    ReactiveFormsModule
   ]
 ```
 Now let's add the markup for our form in upload.component.html.
