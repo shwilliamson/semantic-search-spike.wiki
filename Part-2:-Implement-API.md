@@ -104,11 +104,11 @@ import { FormsModule } from '@angular/forms';
   ]
 ```
 Now let's add the markup for our form in upload.component.html.
-'''
+```
 x
-'''
+```
 Finally, we'll add the javascript to execute the upload in upload.component.ts
-'''
+```
 x
-'''
+```
 
