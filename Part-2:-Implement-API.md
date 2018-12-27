@@ -87,7 +87,7 @@ input S3ObjectInput {
   localUri: String
 }
 ```
-Finally run `amplify push` and a cloud formation template will be executed to create the AppSync graphql endpoint.  By decorating our "Document" type with the @model annotation, a Dynamo DB table will be created to persist the object.  Also note that the Document's "file" field is a custom S3Object type.  We defined this type with special fields that amplify recognizes as referring to an S3 bucket.  Therefore, when we create a Document object, the raw file will also get persisted in S3 and be linked with the record in Dynamo DB.  This helps skirt the 400KB size limit for items in Dynamo DB.
+Finally run `amplify push` and a cloud formation template will be executed to create the AppSync graphql endpoint.  By decorating our "Document" type with the @model annotation, a Dynamo DB table will be created to persist the object.  Also note that the Document's "file" field is a custom S3Object type that has an associated S3ObjectInput type defined.  Ordinarily, the auto-generated inputs are acceptable, but we need to explicitly add the mimeType, visibility, and localUri fields to achieve automatic upload of our file to S3.  Now, when we create a Document object, the auto-generated resolvers will persist our file in S3 and link it with the record in Dynamo DB.  This is referred to as a complex object and helps skirt the 400KB size limit for items in Dynamo DB.
 
 We can also generate typescript code in our project for the above schema by executing `amplify codegen`.  This will generate a src/graphql folder containing definitions for the queries, mutations, and subscriptions available for our Document object.  It will also create a src/API.ts file with types for use with these operations.
 
