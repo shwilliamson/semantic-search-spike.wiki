@@ -93,4 +93,22 @@ We can also generate typescript code in our project for the above schema by exec
 ## S3 storage
 Let's create a bucket in S3 for storing the raw documents by running `amplify add storage`.  When prompted, we'll call the resource "semanticsearchS3" and the bucket "semanticsearchdocs".  We'll provide read/write access to authenticated users only.  Don't forget to follow this with `amplify push`.
 
+## Upload
+Now we can upload a file.  Let's first add support for angular Forms in app.module.ts.
+```
+import { FormsModule } from '@angular/forms';
+
+  imports: [
+    ...,
+    FormsModule
+  ]
+```
+Now let's add the markup for our form in upload.component.html.
+'''
+x
+'''
+Finally, we'll add the javascript to execute the upload in upload.component.ts
+'''
+x
+'''
 
