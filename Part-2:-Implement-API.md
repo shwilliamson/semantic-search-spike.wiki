@@ -78,6 +78,6 @@ type S3Object {
     region: String!
 }
 ```
-
+Finally run `amplify push` and a cloud formation template will be uploaded and executed to create the AppSync graphql endpoint.  This endpoint will support a Document model object backed by a DynamoDB table. 
 
 
