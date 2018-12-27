@@ -105,7 +105,24 @@ import { FormsModule } from '@angular/forms';
 ```
 Now let's add the markup for our form in upload.component.html.
 ```
-x
+<div class="container">
+    <h1>Upload a document</h1>
+    <form>
+      <div class="form-group">
+        <label for="description">Description</label>
+        <input type="text" class="form-control" id="description" required>
+      </div>
+      <div class="form-group">
+        <label for="file">File</label>
+        <input type="file" class="form-control" id="file">
+      </div>
+      <button type="submit" class="btn btn-success">Submit</button>
+    </form>
+</div>
+```
+We'll add Bootstrap css in our styles.css to roughly style our form.
+```
+@import url('https://unpkg.com/bootstrap@3.3.7/dist/css/bootstrap.min.css');
 ```
 Finally, we'll add the javascript to execute the upload in upload.component.ts
 ```
