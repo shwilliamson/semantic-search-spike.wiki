@@ -17,7 +17,6 @@ Now let's add the router in app.module.
 import { RouterModule, Routes } from '@angular/router';
 
 const appRoutes: Routes = [
-  { path: '', component: AppComponent },
   { path: 'search', component: SearchComponent },
   { path: 'upload', component: UploadComponent }
 ];
