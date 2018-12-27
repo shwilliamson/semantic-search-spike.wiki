@@ -62,3 +62,9 @@ Now we can respond to auth events by routing the app.  We'll set up the listener
 With all of this implemented, execute an `amplify publish` and visit the site to confirm that the routing behaves as expected on login.
 
 ## API
+
+Now it's time to add a backend to our app.  We will create a graphQL api using the amplify-cli as follows:
+```
+amplify add api
+
+```
