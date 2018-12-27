@@ -78,6 +78,8 @@ type S3Object {
     region: String!
 }
 ```
-Finally run `amplify push` and a cloud formation template will be uploaded and executed to create the AppSync graphql endpoint.  This endpoint will support a Document model object backed by a DynamoDB table and an S3 bucket.  The S3Object type we defined is special in that amplify recognizes that this refers to an S3 object. 
+Finally run `amplify push` and a cloud formation template will be executed to create the AppSync graphql endpoint.  By decorating our "Document" type with the @model annotation, a Dynamo DB table will be created to persist the object.  Also note that the Document's "file" field is a custom S3Object type.  We defined this type with special fields that amplify recognizes as referring to an S3 bucket.  Therefore, when we create a Document object, the raw file will also get persisted in S3 and be linked with the record in Dynamo DB.  This helps skirt the 400KB size limit for items in Dynamo DB.
+
+We can also generate code stubs in our project for the above schema by executing `amplify codegen`.
 
 
