@@ -127,7 +127,7 @@ We'll add Bootstrap css in our styles.css to roughly style our form.
 @import url('https://unpkg.com/bootstrap@3.3.7/dist/css/bootstrap.min.css');
 ```
 Finally, we'll add the javascript to execute the upload in upload.component.ts
-```
+```javascript
 import { Component, OnInit } from '@angular/core';
 import { FormGroup, FormControl } from '@angular/forms';
 import * as mutations from '../../graphql/mutations';
