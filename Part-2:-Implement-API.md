@@ -6,7 +6,7 @@ This is the second post in a series about creating apps with Amazon amplify CLI 
 * Part 3: Implement semantic search using ElasticSearch and Comprehend.
 
 ## Handle Authentication Events
-We left off in part 1 with user sign up / sign in implemented using aws amplify.  Now, we need to handle user auth events in our app to navigate to the appropriate pages when users log in and out.  Amplify uses a pub/sub model for events via its [Hub](https://aws-amplify.github.io/docs/js/hub) module.  Let first add upload and search components to the app.
+We left off in part 1 with user sign up / sign in implemented using aws amplify.  Now, we need to handle user auth events in our app to navigate to the appropriate pages when users log in and out.  Amplify uses a pub/sub model for events via its [Hub](https://aws-amplify.github.io/docs/js/hub) module.  Let's first add upload and search components to the app.
 ```
 ng generate c upload
 ng generate c search
@@ -75,15 +75,6 @@ type S3Object {
     bucket: String!
     key: String!
     region: String!
-}
-
-input S3ObjectInput {
-  bucket: String!
-  key: String!
-  region: String!
-  mimeType: String
-  visibility: Visibility
-  localUri: String
 }
 ```
 Finally run `amplify push` and a cloud formation template will be executed to create the AppSync graphql endpoint.  By decorating our "Document" type with the @model annotation, a Dynamo DB table will be created to persist the object.  Also note that the Document's "file" field is a custom S3Object type that has an associated S3ObjectInput type defined.  Ordinarily, the auto-generated inputs are acceptable, but we need to explicitly add the mimeType, visibility, and localUri fields to achieve automatic upload of our file to S3.  Now, when we create a Document object, the auto-generated resolvers will persist our file in S3 and link it with the record in Dynamo DB.  This is referred to as a complex object and helps skirt the 400KB size limit for items in Dynamo DB.
