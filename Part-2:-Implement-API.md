@@ -85,7 +85,18 @@ We can also generate graphQL operations and typescript code in our project for t
 Next, we will create a bucket in S3 for storing the raw documents by running `amplify add storage`.  When prompted, name the bucket "semanticsearchdocs".  We'll provide read/write access to authenticated users only.  Don't forget to follow this with `amplify push`.  When the S3 bucket is created, two roles are created and  associated with this bucket for authenticated and unauthenticated access.  These roles restrict access based on public, protected, and private [file access levels](https://aws-amplify.github.io/docs/js/storage).  This is important as you must adhere to this file structure for object keys (as implemented below) when uploading documents or you will get 403s back and spend lots of time trying to sort out why.   
 
 ## Upload
-Now we can upload a file.  Let's first add support for angular Forms in app.module.ts.
+Now we can start to upload documents.  As mentioned above, we will be using the AppSync SDK's GraphQL client for its complex object support.  We'll first need to add a couple npm modules to the project.
+```
+npm install --save aws-appsync graphql-tag
+```
+Next we'll add asynciterable to the lib array in the project's root ts.config to work around compile issues.
+```
+lib: [
+...,
+"esnext.asynciterable" 
+]
+```
+Then add support for angular Forms in app.module.ts.
 ```
 import { ReactiveFormsModule } from '@angular/forms';
 
