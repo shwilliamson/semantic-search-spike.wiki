@@ -204,4 +204,4 @@ export class UploadComponent implements OnInit {
   }
 }
 ```
-
+The main points of interest in the code above concerns capturing the raw file reference the users selects in the file picker (via the onFileChange function) and the onSubmit() function.  Note how we construct the S3Object.  There are two extra fields that aren't in the schema (mimeType and localUri).  This is part of the magic that allows the AppSync client to upload the file to S3, and also why the Amplify client doesn't work when using the generated Typescript Types.  Also note the form of the S3Object key field which must be compatible with the file access levels defined in the S3 roles.
