@@ -126,7 +126,7 @@ We'll add Bootstrap css in our styles.css to roughly style our form.
 ```
 @import url('https://unpkg.com/bootstrap@3.3.7/dist/css/bootstrap.min.css');
 ```
-Finally, we'll add the javascript to execute the upload in upload.component.ts
+Finally, we'll add the javascript to execute the upload in upload.component.ts.  This is really the only substantial code that has been required thus far.
 ```javascript
 import { Component, OnInit } from '@angular/core';
 import { FormGroup, FormControl } from '@angular/forms';
@@ -204,4 +204,4 @@ export class UploadComponent implements OnInit {
   }
 }
 ```
-The main points of interest in the code above concerns capturing the raw file reference the users selects in the file picker (via the onFileChange function) and the onSubmit() function.  Note how we construct the S3Object.  There are two extra fields that aren't in the schema (mimeType and localUri).  This is part of the magic that allows the AppSync client to upload the file to S3, and also why the Amplify client doesn't work when using the generated Typescript Types.  Also note the form of the S3Object key field which must be compatible with the file access levels defined in the S3 roles.
+The main points of interest in the code above concern capturing the raw file reference the users selects in the file picker (via the onFileChange function) and the onSubmit() function.  Note how we construct the S3Object.  There are two extra fields that aren't in the schema (mimeType and localUri).  This is part of the magic that allows the AppSync client to upload the file to S3, and also why the Amplify client doesn't work when using the generated Typescript (see commented out example of how this would work).  Also note the form of the S3Object key field which must be compatible with the file access levels defined in the S3 roles.  The getAppSyncClient function demonstrates how to construct and configure the client that we will use to make the api call.  With this client, we invoke mutate by passing in the mutations.createDocument operation generated from our schema together with the CreateDocumentInput request object.  That's all there is.  Run `amplify publish` to deploy your changes and give it a go.  You should be able to upload a text file.  Afterwards, you should see a record in your DynamoDB table and a new file in the S3 bucket.
